@@ -1,11 +1,29 @@
-h1{
-    color: red;
-    font-weight: bold;
-    size: 24px;
-    font-family: 'Courier New', Courier, monospace;
+/* Estilos globales para centrar y limpiar la página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
 }
-p{
-    color: yellow;
-    size: 12px;
-    background-color: antiquewhite;
+
+h1 {
+    color: #e63946; /* Un rojo más vibrante */
+    font-weight: bold;
+    font-size: 32px; /* Cambiado de 'size' a 'font-size' */
+    font-family: 'Courier New', Courier, monospace;
+    border-bottom: 2px solid #e63946;
+    padding-bottom: 10px;
+}
+
+p {
+    color: #1d3557; /* Un azul marino más profesional */
+    font-size: 16px; /* Cambiado de 'size' a 'font-size' */
+    background-color: #faedcd; /* Tu antiquewhite */
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
